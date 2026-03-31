@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Table & Form</title>
+
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            text-align: center;
+            color: blue;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        form {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        input {
+            margin: 5px;
+            padding: 5px;
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1> Table & Form</h1>
+
+    <!-- Table -->
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+        </tr>
+        <tr>
+            <td>John</td>
+            <td>19</td>
+            <td>AI & DS</td>
+        </tr>
+    </table>
+
+    <!-- Form -->
+    <form>
+        <h1>Registration Form</h1>
+
+        Name:
+        <input type="text" name="name"><br>
+
+        Email:
+        <input type="email" name="email"><br>
+
+        Gender:
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female<br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+   
